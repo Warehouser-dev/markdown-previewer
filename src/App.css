@@ -1,0 +1,215 @@
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  background: #131313;
+  border: 2px solid #242424;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 30px;
+  border-bottom: 2px solid #242424;
+}
+
+h1 {
+  font-size: 1.5em;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  padding: 10px 15px;
+  background: #242424;
+  color: white;
+  border: 2px solid #242424;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+button:hover {
+  background: #2a2a2a;
+  border-color: #404040;
+}
+
+.editor-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  height: calc(100vh - 140px);
+}
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  border-right: 2px solid #242424;
+}
+
+.panel:last-child {
+  border-right: none;
+}
+
+.panel-header {
+  padding: 15px 20px;
+  background: #0a0a0a;
+  border-bottom: 2px solid #242424;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+textarea {
+  flex: 1;
+  padding: 20px;
+  background: #131313;
+  color: #ffffff;
+  border: none;
+  resize: none;
+  font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', monospace;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+textarea:focus {
+  outline: none;
+}
+
+textarea::placeholder {
+  color: #666;
+}
+
+.preview {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+  line-height: 1.6;
+}
+
+.preview h1 {
+  font-size: 2em;
+  margin: 20px 0 10px 0;
+  border-bottom: 2px solid #242424;
+  padding-bottom: 10px;
+}
+
+.preview h2 {
+  font-size: 1.5em;
+  margin: 18px 0 8px 0;
+}
+
+.preview h3 {
+  font-size: 1.25em;
+  margin: 16px 0 8px 0;
+}
+
+.preview p {
+  margin: 10px 0;
+}
+
+.preview ul, .preview ol {
+  margin: 10px 0;
+  padding-left: 30px;
+}
+
+.preview li {
+  margin: 5px 0;
+}
+
+.preview a {
+  color: #6b9eff;
+  text-decoration: none;
+}
+
+.preview a:hover {
+  text-decoration: underline;
+}
+
+.preview code {
+  background: #0a0a0a;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', monospace;
+  font-size: 0.9em;
+  border: 1px solid #242424;
+}
+
+.preview pre {
+  background: #0a0a0a;
+  padding: 15px;
+  border-radius: 8px;
+  border: 2px solid #242424;
+  overflow-x: auto;
+  margin: 15px 0;
+}
+
+.preview pre code {
+  background: none;
+  padding: 0;
+  border: none;
+}
+
+.preview blockquote {
+  border-left: 4px solid #242424;
+  padding-left: 15px;
+  margin: 15px 0;
+  color: #888;
+  font-style: italic;
+}
+
+.preview img {
+  max-width: 100%;
+  border-radius: 8px;
+  border: 2px solid #242424;
+}
+
+.preview table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 15px 0;
+}
+
+.preview th, .preview td {
+  border: 2px solid #242424;
+  padding: 10px;
+  text-align: left;
+}
+
+.preview th {
+  background: #0a0a0a;
+  font-weight: 600;
+}
+
+.preview hr {
+  border: none;
+  border-top: 2px solid #242424;
+  margin: 20px 0;
+}
+
+@media (max-width: 768px) {
+  .editor-container {
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 1fr;
+  }
+
+  .panel {
+    border-right: none;
+    border-bottom: 2px solid #242424;
+  }
+
+  .panel:last-child {
+    border-bottom: none;
+  }
+}
